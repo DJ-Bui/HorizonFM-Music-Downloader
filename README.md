@@ -18,7 +18,7 @@ Built with simplicity in mind, the application provides a clean, modern interfac
 
 ## Features
 
-- Spotify song, album and playlist support.
+- Spotify , Youtube , Soundcloud Support.
 - MP3 quality selection up to 320 kbps.
 - Automatic song titles, artist information and album artwork when available.
 - Multiple simultaneous downloads.
