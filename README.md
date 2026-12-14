@@ -50,7 +50,7 @@ Need assistance, experiencing issues or have a feature suggestion?
 
 ## Disclaimer
 
-This application is intended for downloading music that you have permission to save and use. Users are responsible for complying with applicable copyright laws and platform terms of service.
+This application is intended for downloading music that you have permission to save and use. Users are responsible for complying with applicable copyright laws.
 
 ---
 
