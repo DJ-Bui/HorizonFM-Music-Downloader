@@ -1,4 +1,4 @@
-# 🎵 HorizonFM Music Downloader
+# HorizonFM Music Downloader
 
 **Official music downloading software for HorizonFM DJs.**
 
