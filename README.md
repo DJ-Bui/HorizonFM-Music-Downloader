@@ -1,6 +1,6 @@
 # HorizonFM Music Downloader
 
-**Official music downloading software for HorizonFM DJs.**
+
 
 [![Download Latest Version](https://img.shields.io/badge/DOWNLOAD-LATEST_VERSION-ff9200?style=for-the-badge&logo=windows)](https://github.com/TheARESguy/HorizonFM-Music-Downloader/releases/latest)
 
